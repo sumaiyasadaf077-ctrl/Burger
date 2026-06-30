@@ -1,0 +1,926 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(199, 199, 199);
+}
+
+#main {
+    background-image: url(images/bg.png);
+    width: 1440px;
+    height: 825px;
+}
+
+
+.set-1 {
+    height: 825px;
+    width: 1440px;
+}
+
+.set-1 .head {
+    height: 140px;
+    width: 1440px;
+    /* border: solid 2px; */
+    float: left;
+}
+
+.set-1 .logo {
+    height: 140px;
+    width: 321px;
+    float: left;
+    padding-top: 53px;
+    padding-left: 58px;
+
+}
+
+.set-1 .head .right {
+    height: 140px;
+    width: 540px;
+    float: right;
+}
+
+.set-1 .head .scooter {
+    height: 39px;
+    width: 388px;
+    float: right;
+    margin-top: 51px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #3d2514;
+}
+
+.set-1 .head .menu {
+    height: 50px;
+    width: 540px;
+    border: solid 0px;
+    font-size: 20px;
+    font-family: "Bebas Neue", sans-serif;
+    color: #3d2514;
+    float: right;
+    padding-top: 15px;
+    /* background-color: #bf2222; */
+}
+
+.set-1 .head .menu ul {
+    list-style: none;
+}
+
+.set-1 .head .menu ul li {
+    display: inline;
+    margin-left: 50px;
+}
+
+.set-1 .head .menu ul li a {
+    text-decoration: none;
+    color: #3d2514;
+}
+
+.set-1 .head .menu ul li a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.set-1 .subtitle {
+    height: 683px;
+    width: 687px;
+    /* border: solid 2px; */
+    float: left;
+    /* background-color: rgb(249, 168, 207); */
+}
+
+.set-1 .subtitle .dash {
+    height: 270px;
+    width: 570px;
+    /* background-color: rgb(23, 71, 8); */
+    margin-top: 148px;
+    float: left;
+    margin-left: 65px;
+}
+
+.set-1 .subtitle .dash p {
+    float: left;
+    height: 50px;
+    width: 407px;
+    /* background-color: red; */
+    font-size: 25px;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    padding-top: 7px;
+    border: #3d2514 dashed 2px;
+    color: #3d2514;
+}
+
+.set-1 .subtitle .dash h1 {
+    /* background-color: rgb(255, 132, 0); */
+    height: 145px;
+    width: 539px;
+    float: left;
+    font-size: 130px;
+    color: #3d2514;
+    font-family: "Alfa Slab One", serif;
+    text-shadow: 2px 2px 3px white;
+}
+
+.set-1 .subtitle .dash h2 {
+    /* background-color: rgb(195, 255, 0); */
+    height: 60px;
+    width: 539px;
+    float: left;
+    font-size: 60px;
+    color: #3d2514;
+    font-family: "Alfa Slab One", serif;
+    text-shadow: 2px 2px 3px white;
+}
+
+.set-1 .pics {
+    height: 685px;
+    width: 750px;
+    /* background-color: black; */
+    background-image: url(images/picture3.png);
+    float: left;
+    background-position: 30px 70px;
+    background-repeat: no-repeat;
+    /* border: solid 2px; */
+
+}
+
+.set-1 .pics .price {
+    height: 175px;
+    width: 175px;
+    background-color: #bf2222;
+    float: left;
+    margin-top: 430px;
+    border-radius: 100px;
+    margin-left: 20px;
+}
+
+.set-1 .pics .price-brd {
+    height: 145px;
+    width: 145px;
+    /* background-color:#afbf22; */
+    border: dashed white 2px;
+    float: left;
+    margin-left: 15px;
+    margin-top: 15px;
+    text-align: center;
+    padding-top: 40px;
+
+    border-radius: 100px;
+    border-width: 3px;
+    font-size: 30px;
+}
+
+.set-1 .pics .price-brd h1 {
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+    line-height: 25px;
+}
+
+.set-1 .pics .price-brd h4 {
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+    letter-spacing: 10px;
+}
+
+.set-2 {
+    height: 573px;
+    width: 1440px;
+    background-color: rgb(255, 255, 255);
+    border: solid 0px;
+}
+
+.set-2 .img1 {
+    height: 419px;
+    width: 598px;
+    border: solid red 0px;
+    float: left;
+    background-image: url(images/img1.png);
+    color: rgb(255, 255, 255);
+    background-repeat: no-repeat;
+    margin-top: 80px;
+    margin-left: 110px;
+}
+
+.set-2 .img1 h5 {
+    font-size: 30px;
+    font-family: "Bebas Neue", sans-serif;
+    line-height: 15px;
+    padding-top: 40px;
+    padding-left: 40px;
+}
+
+.set-2 .img1 h1 {
+    font-size: 40px;
+    font-family: "Bebas Neue", sans-serif;
+    padding-left: 40px;
+
+}
+
+.set-2 .img2 {
+    height: 419px;
+    width: 598px;
+    border: solid red 0px;
+    float: left;
+    background-image: url(images/img2.png);
+    color: rgb(255, 255, 255);
+    background-repeat: no-repeat;
+    margin-top: 80px;
+    margin-left: 110px;
+}
+
+.set-2 .img2 h5 {
+    font-size: 30px;
+    font-family: "Bebas Neue", sans-serif;
+    line-height: 15px;
+    padding-top: 40px;
+    padding-left: 40px;
+}
+
+.set-2 .img2 h1 {
+    font-size: 40px;
+    font-family: "Bebas Neue", sans-serif;
+    padding-left: 40px;
+}
+
+.set-2 .img2 h2 {
+    font-size: 40px;
+    font-family: "Bebas Neue", sans-serif;
+    padding-left: 40px;
+    line-height: 25px;
+}
+
+.set-2 .img3 {
+    height: 419px;
+    width: 598px;
+    border: solid red 0px;
+    float: left;
+    background-image: url(images/img3.png);
+    color: rgb(255, 255, 255);
+    background-repeat: no-repeat;
+    margin-top: 80px;
+    margin-left: 110px;
+}
+
+.set-2 .img3 h5 {
+    font-size: 30px;
+    font-family: "Bebas Neue", sans-serif;
+    line-height: 15px;
+    padding-top: 40px;
+    padding-left: 40px;
+}
+
+.set-2 .img3 h1 {
+    font-size: 40px;
+    font-family: "Bebas Neue", sans-serif;
+    padding-left: 40px;
+
+}
+
+.set-2 .img2 {
+    height: 194px;
+    width: 598px;
+    border: solid 0px;
+    float: left;
+    margin-left: 45px;
+    margin-top: 80px;
+}
+
+
+.set-2 .img3 {
+    height: 194px;
+    width: 598px;
+    border: solid 0px;
+    float: left;
+    margin-left: 45px;
+    margin-top: 37px;
+}
+
+
+.set-3 {
+    height: 257px;
+    width: 1440px;
+    background-color: white;
+}
+
+.set-3 .sen1 {
+    height: 47px;
+    width: 221px;
+    background-color: #ffc045;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+    color: #3d2514;
+    border: solid 0px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.set-3 .sen2 {
+    height: 110px;
+    width: 1440px;
+    color: #3d2514;
+    font-size: 80px;
+    font-family: "Alfa Slab One", serif;
+    font-weight: bold;
+    border: solid 0px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.set-3 .sen3 {
+    height: 96px;
+    width: 1082px;
+    color: #3d2514;
+    font-size: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: solid 0px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.set-4 {
+    height: 690px;
+    width: 1440px;
+    background-color: rgb(255, 255, 255);
+}
+
+.set-4 .box1 {
+    height: 690px;
+    width: 455px;
+    /* border: solid 2px; */
+    float: left;
+    /* background-color: palevioletred; */
+}
+
+.set-4 .box1 .burger1 {
+    /* background-color: orange; */
+    height: 393px;
+    width: 455px;
+    /* border: solid 2px; */
+    transition: transform .2s;
+    float: left;
+    padding-top: 53px;
+}
+
+.set-4 .box1 .burger1 :hover {
+    -ms-transform: scale(1);
+    -webkit-transform: scale(1);
+    transform: scale(1.2);
+}
+
+.set-4 .box1 .title1 {
+    /* background-color: rgb(106, 161, 11); */
+    height: 53px;
+    width: 455px;
+    /* border: solid 2px; */
+    float: left;
+    color: #3d2514;
+    font-size: 30px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.set-4 .box1 .subtitle1 {
+    /* background-color: rgb(3, 36, 98); */
+    height: 76px;
+    width: 366px;
+    /* border: solid 2px; */
+    float: left;
+    color: #3d2514;
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    margin-left: 45px;
+}
+.set-4 .box1 .button1 {
+    /* border: solid 1px; */
+    height: auto;
+    transition-duration: 0.4s;
+}
+.set-4 .box1 .button1 :hover{
+    background-color: rgb(6, 146, 25);
+    color: white;
+}
+
+
+.set-4 .box1 .on {
+    /* border: solid 1px; */
+    background-color: red;
+    height: 50px;
+    width: 200px;
+    font-family: "Alfa Slab One", serif;
+    color: white;
+    margin-left: 130px;
+    font-size: 20px;
+}
+
+.set-4 .box2 .on1 {
+    /* border: solid 1px; */
+    background-color: red;
+    height: 50px;
+    width: 200px;
+    font-family: "Alfa Slab One", serif;
+    color: white;
+    margin-left: 130px;
+    font-size: 20px;
+}
+
+.set-4 .box3 .on2 {
+    /* border: solid 1px; */
+    background-color: red;
+    height: 50px;
+    width: 200px;
+    font-family: "Alfa Slab One", serif;
+    color: white;
+    margin-left: 167px;
+    font-size: 20px;
+}
+
+.set-4 .box2 {
+    height: 690px;
+    width: 455px;
+    /* border: solid 2px; */
+    float: left;
+}
+
+.set-4 .burger2 {
+    height: 393px;
+    width: 512px;
+    /* border: solid 2px; */
+    float: left;
+    text-align: center;
+    transition: transform .2s;
+    padding-top: 15px;
+}
+.set-4 .box2 .burger2 :hover {
+    -ms-transform: scale(1);
+    -webkit-transform: scale(1);
+    transform: scale(1.2);
+}
+
+.set-4 .box2 .title2 {
+    height: 53px;
+    width: 455px;
+    /* border: solid 2px; */
+    float: left;
+    color: #3d2514;
+    font-size: 30px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.set-4 .box2 .subtitle2 {
+    height: 76px;
+    width: 366px;
+    /* border: solid 2px; */
+    float: left;
+    color: #3d2514;
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    margin-left: 45px;
+}
+
+.set-4 .box2 .button2 {
+    /* border: solid 1px; */
+    height: auto;
+    transition-duration: 0.4s;
+}
+.set-4 .box2 .button2 :hover{
+    background-color: rgb(6, 146, 25);
+    color: white;
+}
+
+.set-4 .box3 {
+    height: 690px;
+    width: 480px;
+    /* border: solid 2px; */
+    float: left;
+    /* background-color: yellowgreen; */
+}
+
+.set-4 .burger3 {
+    height: 393px;
+    width: 450px;
+    /* border: solid 2px; */
+    transition: transform .2s;
+    float: left;
+    padding-top: 53px;
+}
+.set-4 .box3 .burger3 :hover {
+    -ms-transform: scale(1);
+    -webkit-transform: scale(1);
+    transform: scale(1.2);
+}
+
+.set-4 .box3 .title3 {
+    height: 53px;
+    width: 455px;
+    /* border: solid 2px; */
+    float: left;
+    color: #3d2514;
+    font-size: 30px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: bold;
+    padding-left: 180px;
+}
+
+.set-4 .box3 .subtitle3 {
+    height: 76px;
+    width: 366px;
+    /* border: solid 2px; */
+    float: left;
+    color: #3d2514;
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    margin-left: 85px;
+    /* background-color: wheat; */
+}
+
+.set-4 .box3 .button3 {
+    /* border: solid 1px; */
+    height: auto;
+    transition-duration: 0.4s;
+}
+.set-4 .box3 .button3 :hover{
+    background-color: rgb(6, 146, 25);
+    color: white;
+}
+
+
+.set-5 {
+    height: 508px;
+    width: 1440px;
+    background-color: rgb(255, 255, 255);
+}
+
+.set-5 .white {
+    height: 490px;
+    width: 1300px;
+    border: solid 0px;
+    box-shadow: 0px 20px 20px rgba(0, 0, 0, 0.242);
+}
+
+.set-5 .white .part1 {
+    height: 490px;
+    width: 610px;
+    border: solid 0px;
+    float: left;
+}
+
+.set-5 .white .discover {
+    height: 37px;
+    width: 610px;
+    float: left;
+    border: solid 0px;
+    color: #3d2514;
+    font-size: 25px;
+    font-family: "Bebas Neue", sans-serif;
+    margin-top: 55px;
+    padding-left: 54px;
+}
+
+.set-5 .white .discover2 {
+    height: 37px;
+    width: 610px;
+    float: left;
+    border: solid 0px;
+    color: #3d2514;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: "Alfa Slab One", serif;
+    padding-left: 54px;
+}
+
+.set-5 .white .discover3 {
+    height: 363px;
+    width: 610px;
+    float: left;
+    border: solid 0px;
+    color: #7b7a7a;
+    font-size: 22px;
+    font-family: "Montserrat", sans-serif;
+    padding-top: 45px;
+    padding-left: 54px;
+}
+
+.set-5 .white .part2 {
+    height: 490px;
+    width: 688px;
+    float: left;
+    padding: 25px 15px;
+}
+
+.set-6 {
+    height: 690px;
+    width: 1440px;
+    background-color: rgb(255, 255, 255);
+}
+
+.set-6 .set-6a {
+    height: 690px;
+    width: 324px;
+    /* background-color: rgb(253, 0, 0); */
+    float: left;
+}
+
+.set-6 .set-6a .brg6 {
+    height: 250px;
+    width: 324px;
+    /* background-color: #ffc045; */
+    float: left;
+}
+
+.set-6 .set-6a .bottle {
+    height: 438px;
+    width: 324px;
+    /* background-color: #946508; */
+    float: left;
+    padding-left: 100px;
+}
+
+.set-6 .set-6b {
+    height: 690px;
+    width: 795px;
+    /* background-color: rgb(253, 139, 0); */
+    float: left;
+}
+
+.set-6 .set-6b .b-i {
+    height: 250px;
+    width: 795px;
+    /* background-color: rgb(219, 253, 0); */
+    float: left;
+}
+
+.set-6 .set-6b .b-i h5 {
+    text-align: center;
+    font-size: 25px;
+    color: #3d2514;
+    line-height: 50px;
+    padding-top: 75px;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 4px;
+}
+
+.set-6 .set-6b .b-i h1 {
+    text-align: center;
+    font-size: 50px;
+    color: #3d2514;
+    font-family: "Alfa Slab One", serif;
+}
+
+.set-6 .set-6c {
+    height: 690px;
+    width: 320px;
+    /* background-color: rgb(181, 253, 0); */
+    float: left;
+}
+
+.set-6 .set-6b .b-ii {
+    height: 440px;
+    width: 795px;
+    /* background-color: rgb(30, 253, 0); */
+    float: left;
+    text-align: center;
+}
+
+.set-6 .set-6b .b-ii .name-b {
+    height: 70px;
+    width: 380px;
+    text-align: left;
+    font-family: "Bebas Neue", sans-serif;
+    border-radius: 5px;
+    border: solid 1px #bebebe;
+    padding-left: 23px;
+    margin-top: 15px;
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+.set-6 .set-6b .b-ii .email-b {
+    height: 70px;
+    width: 380px;
+    text-align: left;
+    font-family: "Bebas Neue", sans-serif;
+    border-radius: 5px;
+    border: solid 1px #bebebe;
+    padding-left: 23px;
+    font-size: 20px;
+}
+
+.set-6 .set-6b .b-ii .date-b {
+    height: 70px;
+    width: 380px;
+    text-align: left;
+    border-radius: 5px;
+    border: solid 1px #bebebe;
+    font-family: "Bebas Neue", sans-serif;
+    padding-left: 23px;
+    margin-top: 28px;
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+.set-6 .set-6b .b-ii .time-b {
+    height: 70px;
+    width: 380px;
+    text-align: left;
+    border-radius: 5px;
+    border: solid 1px #bebebe;
+    font-family: "Bebas Neue", sans-serif;
+    padding-left: 23px;
+    font-size: 20px;
+}
+
+.set-6 .set-6b .b-ii .people-b {
+    height: 70px;
+    width: 380px;
+    text-align: left;
+    border-radius: 5px;
+    border: solid 1px #bebebe;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+    padding-left: 23px;
+    margin-top: 28px;
+    margin-right: 15px;
+    background-color: #ffffff;
+}
+
+.set-6 .set-6b .b-ii .find-b {
+    height: 70px;
+    width: 380px;
+    text-align: left;
+    background-color: #bf2222;
+    border-radius: 5px;
+    font-family: "Alfa Slab One", serif;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: 1px;
+    border: 0;
+    transition-duration: 0.4s;
+}
+.set-6 .set-6b .b-ii .find-b:hover {
+    background-color: #920909;
+    color: #ffffff;
+}
+
+
+
+
+
+.set-6 .set-6c .meal {
+    /* background-color: aqua; */
+    height: 500px;
+    margin-top: 190px;
+}
+
+.set-7 {
+    height: 590px;
+    width: 1440px;
+    background-color: rgb(255, 255, 255);
+}
+
+.set-7 .bottom {
+    height: 526px;
+    width: 1326px;
+    background-image: url(images/last.png);
+}
+
+.set-7 .bottom .sec-a {
+    height: 445px;
+    width: 522px;
+    /* background-color: #fd0101; */
+    float: left;
+    margin-left: 44px;
+    margin-top: 80px;
+}
+
+.set-7 .bottom .sec-a .bg-house1 {
+    height: 95px;
+    width: 522px;
+    /* background-color: aqua; */
+    float: left;
+}
+
+.set-7 .bottom .sec-a .bg-house2 {
+    height: 138px;
+    width: 522px;
+    /* background-color: rgb(0, 255, 98); */
+    float: left;
+    padding-top: 43px;
+    font-size: 16px;
+    font-family: "Montserrat", sans-serif;
+    color: white;
+}
+
+.set-7 .bottom .sec-a .bg-house3 {
+    height: 185px;
+    width: 522px;
+    /* background-color: rgb(98, 0, 255); */
+    float: left;
+    padding-top: 165px;
+    font-size: 16px;
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+}
+
+.set-7 .bottom .sec-b {
+    height: 290px;
+    width: 424px;
+    /* background-color: #fd9801; */
+    float: right;
+    margin-top: 235px;
+}
+
+.set-7 .bottom .sec-b .location {
+    height: 52px;
+    width: 37px;
+    /* background-color: rgb(160, 207, 248); */
+    font-size: 30px;
+    background-repeat: no-repeat;
+    float: left;
+} 
+.set-7 .bottom .sec-b .location a {
+    color: white;
+}
+.set-7 .bottom .sec-b .location a:hover{
+    color: #a4a3a3;
+}
+
+.set-7 .bottom .sec-b .loc-add {
+    height: 52px;
+    width: 340px;
+    /* background-color: rgb(29, 136, 228); */
+    font-size: 18px;
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+    float: left;
+    margin-left: 33px;
+}
+
+.set-7 .bottom .sec-b .mail {
+    height: 52px;
+    width: 37px;
+    /* background-color: rgb(213, 160, 248); */
+   
+    background-repeat: no-repeat;
+    float: left;
+    font-size: 30px;
+}
+.set-7 .bottom .sec-b .mail a {
+    color: white;
+}
+.set-7 .bottom .sec-b .mail a:hover{
+    color: #a4a3a3;
+}
+
+.set-7 .bottom .sec-b .mail-add {
+    height: 52px;
+    width: 340px;
+    /* background-color: rgb(228, 29, 215); */
+    font-size: 18px;
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+    float: left;
+    margin-left: 33px;
+
+}
+
+.set-7 .bottom .sec-b .icons {
+    height: 36px;
+    width: 300px;
+    /* background-color: rgb(5, 103, 26); */
+    float: right;
+    margin-top: 150px;
+}
+
+.set-7 .bottom .sec-b .icons ul {
+    list-style: none;
+    font-size: 30px;
+
+}
+.set-7 .bottom .sec-b .icons ul a {
+    color: white;
+}
+.set-7 .bottom .sec-b .icons ul a:hover {
+    color: rgb(151, 150, 149);
+}
+
+.set-7 .bottom .sec-b .icons ul li {
+    display: inline;
+    margin-right: 20px;
+}
